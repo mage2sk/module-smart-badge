@@ -6,6 +6,8 @@ The storefront part is a small script that finds product images on the page, req
 
 Product page: [kishansavaliya.com/magento-2-smart-badge.html](https://kishansavaliya.com/magento-2-smart-badge.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Badge rules managed in an admin grid ("Manage Badges") with inline editing, mass delete and mass status change.
