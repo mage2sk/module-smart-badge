@@ -193,6 +193,10 @@ The tables `panth_smart_badge` and `panth_smart_badge_rule`, the `smart_badge/*`
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-smart-badge/issues](https://github.com/mage2sk/module-smart-badge/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, verifying the module, global configuration, creating a badge rule, badge types, smart conditions, display settings, advanced styling, scheduling, badge images, animations, managing rules in the grid and troubleshooting.
