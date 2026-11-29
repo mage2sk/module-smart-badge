@@ -347,7 +347,7 @@ class BadgeService
             'featured' => 'fa-solid fa-star',
         ];
 
-        return $iconMap[$type] ?? 'fa-solid fa-tag';
+        return $iconMap[$type ?? ''] ?? 'fa-solid fa-tag';
     }
 
     private function getCssVarForType(?string $type): string
@@ -363,7 +363,7 @@ class BadgeService
             'featured' => '--badge-new',
         ];
 
-        return $cssVarMap[$type] ?? '--badge-new';
+        return $cssVarMap[$type ?? ''] ?? '--badge-new';
     }
 
     private function isValidHexColor($color): bool

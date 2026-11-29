@@ -62,14 +62,14 @@ class DataProvider extends AbstractDataProvider
                 $ruleData['badge_image'] = $this->formatBadgeImage($ruleData['badge_image']);
             }
 
-            $this->loadedData[$rule->getId()] = $ruleData;
+            $this->loadedData[$rule->getId() ?? ''] = $ruleData;
         }
 
         $data = $this->dataPersistor->get('smartbadge_rule');
         if (!empty($data)) {
             $rule = $this->collection->getNewEmptyItem();
             $rule->setData($data);
-            $this->loadedData[$rule->getId()] = $rule->getData();
+            $this->loadedData[$rule->getId() ?? ''] = $rule->getData();
             $this->dataPersistor->clear('smartbadge_rule');
         }
 
